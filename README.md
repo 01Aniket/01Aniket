@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Aniket Hundre
 - 👀 I’m interested in Software Development
-- 🌱 I’m currently learning Machine Learning
+- 🌱 I’m currently learning Generative AI/RAG
 - 📫 How to reach me anikethundre07@gmail.com
 
 <!---
