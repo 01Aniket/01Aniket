@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Aniket Hundre
-- 👀 I’m interested in Software Development
+- 👀 Software Engineer | 3 Years Exp | GenAI/RAG, Python, Angular, Typescript, ASP.Net 
 - 🌱 I’m currently learning Generative AI/RAG
 - 📫 How to reach me anikethundre07@gmail.com
 
